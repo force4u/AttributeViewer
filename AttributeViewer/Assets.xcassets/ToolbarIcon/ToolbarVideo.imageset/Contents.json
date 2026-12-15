@@ -1,0 +1,33 @@
+{
+  "images" : [
+    {
+      "filename" : "ToolbarVideo.svg",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "filename" : "ToolbarVideo 1.svg",
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "filename" : "ToolbarVideo 2.svg",
+      "idiom" : "universal",
+      "scale" : "3x"
+    },
+    {
+      "filename" : "ToolbarVideo 3.svg",
+      "idiom" : "mac",
+      "scale" : "1x"
+    },
+    {
+      "filename" : "ToolbarVideo 4.svg",
+      "idiom" : "mac",
+      "scale" : "2x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

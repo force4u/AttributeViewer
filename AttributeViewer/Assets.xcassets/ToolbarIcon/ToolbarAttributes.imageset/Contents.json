@@ -1,0 +1,33 @@
+{
+  "images" : [
+    {
+      "filename" : "ToolbarAttributes.svg",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "filename" : "ToolbarAttributes 1.svg",
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "filename" : "ToolbarAttributes 2.svg",
+      "idiom" : "universal",
+      "scale" : "3x"
+    },
+    {
+      "filename" : "ToolbarAttributes 3.svg",
+      "idiom" : "mac",
+      "scale" : "1x"
+    },
+    {
+      "filename" : "ToolbarAttributes 4.svg",
+      "idiom" : "mac",
+      "scale" : "2x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
