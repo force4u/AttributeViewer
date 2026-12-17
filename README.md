@@ -1,5 +1,7 @@
 # AttributeViewer
 
+  <img width="480" height="349" alt="2026-12-17_15-41-52-480x349" src="https://github.com/user-attachments/assets/33c2c676-9b60-4b27-8332-cc4ebbd54611" />
+
 **AttributeViewer** is a macOS application for viewing file and folder metadata, media metadata, and Extended Attributes (EA).
 
 It provides an easy way to inspect various file attributes and metadata, including filesystem information, image EXIF data, video and audio metadata, and extended attribute values.
